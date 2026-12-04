@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+SOURCE CODE/Emotion/songs/
+*.mp3
+*.wav
+*.flac
